@@ -23,190 +23,254 @@
         <p class="text-sm md:text-base mt-2 font-medium opacity-90">¡Haz tu pedido hoy mismo por WhatsApp!</p>
     </header>
 
-    <main class="max-w-6xl w-full mx-auto px-4 py-8 flex-grow">
+    <main class="max-w-7xl w-full mx-auto px-4 py-8 flex-grow grid grid-cols-1 lg:grid-cols-4 gap-8">
         
-        <section class="mb-12">
-            <div class="flex items-center space-x-3 mb-6 border-b border-gray-200 pb-2">
-                <i class="fa-solid fa-pizza-slice text-red-500 text-2xl"></i>
-                <h2 class="text-2xl font-bold text-gray-800">Nuestras Pizzas</h2>
-            </div>
+        <div class="lg:col-span-3 space-y-12">
             
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
-                    <img src="WhatsApp Image 2026-05-29 at 9.50.10 AM (3).jpeg" alt="Pizza Hawaiana Rectangular" class="w-full h-48 object-cover">
-                    <div class="p-4 flex flex-col flex-grow justify-between">
-                        <div>
-                            <h3 class="font-bold text-lg text-gray-900 product-name">Pizza Hawaiana Rectangular</h3>
-                            <p class="text-gray-500 text-sm mt-1">Deliciosa combinación de jamón, queso derretido y piña.</p>
+            <section>
+                <div class="flex items-center space-x-3 mb-6 border-b border-gray-200 pb-2">
+                    <i class="fa-solid fa-pizza-slice text-red-500 text-2xl"></i>
+                    <h2 class="text-2xl font-bold text-gray-800">Nuestras Pizzas</h2>
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
+                        <img src="WhatsApp Image 2026-05-29 at 9.50.10 AM (3).jpeg" alt="Pizza Hawaiana Rectangular" class="w-full h-48 object-cover">
+                        <div class="p-4 flex flex-col flex-grow justify-between">
+                            <div>
+                                <h3 class="font-bold text-lg text-gray-900 product-name">Pizza Hawaiana Rectangular</h3>
+                                <p class="text-gray-500 text-sm mt-1">Deliciosa combinación de jamón, queso derretido y piña.</p>
+                            </div>
+                            <div class="mt-4 flex items-center justify-between">
+                                <span class="text-xl font-extrabold text-red-500">$<span class="product-price">180</span></span>
+                                <div class="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
+                                    <button onclick="changeQty(this, -1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">-</button>
+                                    <span class="qty font-bold px-2">0</span>
+                                    <button onclick="changeQty(this, 1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">+</button>
+                                </div>
+                            </div>
                         </div>
-                        <div class="mt-4 flex items-center justify-between">
-                            <span class="text-xl font-extrabold text-red-500">$<span class="product-price">180</span></span>
-                            <div class="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
-                                <button onclick="changeQty(this, -1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">-</button>
-                                <span class="qty font-bold px-2">0</span>
-                                <button onclick="changeQty(this, 1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">+</button>
+                    </div>
+
+                    <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
+                        <img src="WhatsApp Image 2026-05-29 at 9.50.10 AM.jpeg" alt="Pizza Pepperoni Clásica" class="w-full h-48 object-cover">
+                        <div class="p-4 flex flex-col flex-grow justify-between">
+                            <div>
+                                <h3 class="font-bold text-lg text-gray-900 product-name">Pizza Pepperoni Clásica</h3>
+                                <p class="text-gray-500 text-sm mt-1">Abundante pepperoni con la perfecta costra dorada.</p>
+                            </div>
+                            <div class="mt-4 flex items-center justify-between">
+                                <span class="text-xl font-extrabold text-red-500">$<span class="product-price">160</span></span>
+                                <div class="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
+                                    <button onclick="changeQty(this, -1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">-</button>
+                                    <span class="qty font-bold px-2">0</span>
+                                    <button onclick="changeQty(this, 1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
+                        <img src="WhatsApp Image 2026-05-29 at 9.50.09 AM (2).jpeg" alt="Pizza de Chorizo con Chiles" class="w-full h-48 object-cover">
+                        <div class="p-4 flex flex-col flex-grow justify-between">
+                            <div>
+                                <h3 class="font-bold text-lg text-gray-900 product-name">Pizza con Chorizo y Jalapeños</h3>
+                                <p class="text-gray-500 text-sm mt-1">Toque mexicano con chorizo bien sazonado y rodajas de chile.</p>
+                            </div>
+                            <div class="mt-4 flex items-center justify-between">
+                                <span class="text-xl font-extrabold text-red-500">$<span class="product-price">170</span></span>
+                                <div class="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
+                                    <button onclick="changeQty(this, -1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">-</button>
+                                    <span class="qty font-bold px-2">0</span>
+                                    <button onclick="changeQty(this, 1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
+                        <img src="WhatsApp Image 2026-05-29 at 9.50.09 AM (3).jpeg" alt="Pizza Mitad y Mitad" class="w-full h-48 object-cover">
+                        <div class="p-4 flex flex-col flex-grow justify-between">
+                            <div>
+                                <h3 class="font-bold text-lg text-gray-900 product-name">Pizza Mitad y Mitad</h3>
+                                <p class="text-gray-500 text-sm mt-1">¿No te decides? Elige mitad pepperoni con champiñón y mitad hawaiana.</p>
+                            </div>
+                            <div class="mt-4 flex items-center justify-between">
+                                <span class="text-xl font-extrabold text-red-500">$<span class="product-price">185</span></span>
+                                <div class="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
+                                    <button onclick="changeQty(this, -1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">-</button>
+                                    <span class="qty font-bold px-2">0</span>
+                                    <button onclick="changeQty(this, 1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">+</button>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
+            </section>
 
-                <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
-                    <img src="WhatsApp Image 2026-05-29 at 9.50.10 AM.jpeg" alt="Pizza Pepperoni Clásica" class="w-full h-48 object-cover">
-                    <div class="p-4 flex flex-col flex-grow justify-between">
-                        <div>
-                            <h3 class="font-bold text-lg text-gray-900 product-name">Pizza Pepperoni Clásica</h3>
-                            <p class="text-gray-500 text-sm mt-1">Abundante pepperoni con la perfecta costra dorada.</p>
+            <section>
+                <div class="flex items-center space-x-3 mb-6 border-b border-gray-200 pb-2">
+                    <i class="fa-solid fa-ice-cream text-yellow-500 text-2xl"></i>
+                    <h2 class="text-2xl font-bold text-gray-800">Antojitos & Crepas</h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
+                        <img src="WhatsApp Image 2026-05-29 at 9.50.11 AM.jpeg" alt="Vasitos de jericalla o flan" class="w-full h-48 object-cover">
+                        <div class="p-4 flex flex-col flex-grow justify-between">
+                            <div>
+                                <h3 class="font-bold text-lg text-gray-900 product-name">Postres individuales</h3>
+                                <p class="text-gray-500 text-sm mt-1">Vasitos individuales listos con un toque de canela.</p>
+                            </div>
+                            <div class="mt-4 flex items-center justify-between">
+                                <span class="text-xl font-extrabold text-red-500">$<span class="product-price">25</span></span>
+                                <div class="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
+                                    <button onclick="changeQty(this, -1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">-</button>
+                                    <span class="qty font-bold px-2">0</span>
+                                    <button onclick="changeQty(this, 1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">+</button>
+                                </div>
+                            </div>
                         </div>
-                        <div class="mt-4 flex items-center justify-between">
-                            <span class="text-xl font-extrabold text-red-500">$<span class="product-price">160</span></span>
-                            <div class="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
-                                <button onclick="changeQty(this, -1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">-</button>
-                                <span class="qty font-bold px-2">0</span>
-                                <button onclick="changeQty(this, 1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">+</button>
+                    </div>
+
+                    <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
+                        <img src="WhatsApp Image 2026-05-29 at 9.50.07 AM.jpeg" alt="Crepa fresa chocolate" class="w-full h-48 object-cover">
+                        <div class="p-4 flex flex-col flex-grow justify-between">
+                            <div>
+                                <h3 class="font-bold text-lg text-gray-900 product-name">Crepa Fresa y Chocolate</h3>
+                                <p class="text-gray-500 text-sm mt-1">Preparada con fresas frescas cortadas y chispas de chocolate fino.</p>
+                            </div>
+                            <div class="mt-4 flex items-center justify-between">
+                                <span class="text-xl font-extrabold text-red-500">$<span class="product-price">65</span></span>
+                                <div class="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
+                                    <button onclick="changeQty(this, -1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">-</button>
+                                    <span class="qty font-bold px-2">0</span>
+                                    <button onclick="changeQty(this, 1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
+                        <img src="WhatsApp Image 2026-05-29 at 9.50.08 AM.jpeg" alt="Plátanos fritos" class="w-full h-48 object-cover">
+                        <div class="p-4 flex flex-col flex-grow justify-between">
+                            <div>
+                                <h3 class="font-bold text-lg text-gray-900 product-name">Plátanos Fritos con Crema</h3>
+                                <p class="text-gray-500 text-sm mt-1">Plátanos machos fritos, cubiertos de crema, queso rallado y un toque picante.</p>
+                            </div>
+                            <div class="mt-4 flex items-center justify-between">
+                                <span class="text-xl font-extrabold text-red-500">$<span class="product-price">45</span></span>
+                                <div class="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
+                                    <button onclick="changeQty(this, -1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">-</button>
+                                    <span class="qty font-bold px-2">0</span>
+                                    <button onclick="changeQty(this, 1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
+                        <img src="WhatsApp Image 2026-05-29 at 9.50.09 AM (1).jpeg" alt="Sopes o chalupitas" class="w-full h-48 object-cover">
+                        <div class="p-4 flex flex-col flex-grow justify-between">
+                            <div>
+                                <h3 class="font-bold text-lg text-gray-900 product-name">Sopes / Antojitos Mexicanos</h3>
+                                <p class="text-gray-500 text-sm mt-1">Base de maíz frita con deliciosa salsa roja casera, crema y queso fresco.</p>
+                            </div>
+                            <div class="mt-4 flex items-center justify-between">
+                                <span class="text-xl font-extrabold text-red-500">$<span class="product-price">50</span></span>
+                                <div class="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
+                                    <button onclick="changeQty(this, -1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">-</button>
+                                    <span class="qty font-bold px-2">0</span>
+                                    <button onclick="changeQty(this, 1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">+</button>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
+            </section>
+        </div>
 
-                <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
-                    <img src="WhatsApp Image 2026-05-29 at 9.50.09 AM (2).jpeg" alt="Pizza de Chorizo con Chiles" class="w-full h-48 object-cover">
-                    <div class="p-4 flex flex-col flex-grow justify-between">
+        <div class="lg:col-span-1 space-y-8">
+            
+            <section class="bg-white p-4 rounded-2xl border border-gray-100 shadow-sm">
+                <div class="flex items-center space-x-2 mb-4 border-b border-gray-100 pb-2">
+                    <i class="fa-solid fa-bottle-water text-blue-500 text-xl"></i>
+                    <h2 class="text-xl font-bold text-gray-800">Bebidas</h2>
+                </div>
+                
+                <div class="space-y-4">
+                    <div class="product-card bg-gray-50 rounded-xl p-3 border border-gray-100 flex flex-col justify-between">
+                        <img src="image_c70e9f.jpg" alt="Botella Jumex" class="w-full h-32 object-contain bg-white rounded-lg p-1 mb-2">
                         <div>
-                            <h3 class="font-bold text-lg text-gray-900 product-name">Pizza con Chorizo y Jalapeños</h3>
-                            <p class="text-gray-500 text-sm mt-1">Toque mexicano con chorizo bien sazonado y rodajas de chile.</p>
+                            <h4 class="font-bold text-sm text-gray-900 product-name">Jugo Jumex Botella 450ml</h4>
+                            <p class="text-gray-400 text-xs">Variedad de sabores naturales.</p>
                         </div>
-                        <div class="mt-4 flex items-center justify-between">
-                            <span class="text-xl font-extrabold text-red-500">$<span class="product-price">170</span></span>
-                            <div class="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
-                                <button onclick="changeQty(this, -1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">-</button>
-                                <span class="qty font-bold px-2">0</span>
-                                <button onclick="changeQty(this, 1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">+</button>
+                        <div class="mt-2 flex items-center justify-between">
+                            <span class="text-base font-extrabold text-red-500">$<span class="product-price">20</span></span>
+                            <div class="flex items-center space-x-1 bg-white border border-gray-200 rounded-lg p-0.5">
+                                <button onclick="changeQty(this, -1)" class="w-6 h-6 text-sm rounded bg-gray-50 font-bold shadow-sm hover:bg-gray-100">-</button>
+                                <span class="qty text-sm font-bold px-1.5">0</span>
+                                <button onclick="changeQty(this, 1)" class="w-6 h-6 text-sm rounded bg-gray-50 font-bold shadow-sm hover:bg-gray-100">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card bg-gray-50 rounded-xl p-3 border border-gray-100 flex flex-col justify-between">
+                        <img src="image_c70e9f.jpg" alt="Lata Jumex" class="w-full h-32 object-contain bg-white rounded-lg p-1 mb-2">
+                        <div>
+                            <h4 class="font-bold text-sm text-gray-900 product-name">Jugo en Lata 335ml</h4>
+                            <p class="text-gray-400 text-xs">Práctica presentación fría.</p>
+                        </div>
+                        <div class="mt-2 flex items-center justify-between">
+                            <span class="text-base font-extrabold text-red-500">$<span class="product-price">18</span></span>
+                            <div class="flex items-center space-x-1 bg-white border border-gray-200 rounded-lg p-0.5">
+                                <button onclick="changeQty(this, -1)" class="w-6 h-6 text-sm rounded bg-gray-50 font-bold shadow-sm hover:bg-gray-100">-</button>
+                                <span class="qty text-sm font-bold px-1.5">0</span>
+                                <button onclick="changeQty(this, 1)" class="w-6 h-6 text-sm rounded bg-gray-50 font-bold shadow-sm hover:bg-gray-100">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card bg-gray-50 rounded-xl p-3 border border-gray-100 flex flex-col justify-between">
+                        <img src="image_c70e9f.jpg" alt="Refrescos" class="w-full h-32 object-contain bg-white rounded-lg p-1 mb-2">
+                        <div>
+                            <h4 class="font-bold text-sm text-gray-900 product-name">Refrescos / Agua Embotellada</h4>
+                            <p class="text-gray-400 text-xs">Coca-Cola y marcas comerciales.</p>
+                        </div>
+                        <div class="mt-2 flex items-center justify-between">
+                            <span class="text-base font-extrabold text-red-500">$<span class="product-price">15</span></span>
+                            <div class="flex items-center space-x-1 bg-white border border-gray-200 rounded-lg p-0.5">
+                                <button onclick="changeQty(this, -1)" class="w-6 h-6 text-sm rounded bg-gray-50 font-bold shadow-sm hover:bg-gray-100">-</button>
+                                <span class="qty text-sm font-bold px-1.5">0</span>
+                                <button onclick="changeQty(this, 1)" class="w-6 h-6 text-sm rounded bg-gray-50 font-bold shadow-sm hover:bg-gray-100">+</button>
                             </div>
                         </div>
                     </div>
                 </div>
+            </section>
 
-                <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
-                    <img src="WhatsApp Image 2026-05-29 at 9.50.09 AM (3).jpeg" alt="Pizza Mitad y Mitad" class="w-full h-48 object-cover">
-                    <div class="p-4 flex flex-col flex-grow justify-between">
-                        <div>
-                            <h3 class="font-bold text-lg text-gray-900 product-name">Pizza Mitad y Mitad</h3>
-                            <p class="text-gray-500 text-sm mt-1">¿No te decides? Elige mitad pepperoni con champiñón y mitad hawaiana.</p>
-                        </div>
-                        <div class="mt-4 flex items-center justify-between">
-                            <span class="text-xl font-extrabold text-red-500">$<span class="product-price">185</span></span>
-                            <div class="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
-                                <button onclick="changeQty(this, -1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">-</button>
-                                <span class="qty font-bold px-2">0</span>
-                                <button onclick="changeQty(this, 1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">+</button>
-                            </div>
-                        </div>
+            <section class="bg-white rounded-2xl p-4 border border-gray-100 shadow-sm sticky top-4">
+                <div class="flex items-center space-x-3 mb-4 border-b border-gray-100 pb-2">
+                    <i class="fa-solid fa-user-tag text-red-500 text-lg"></i>
+                    <h2 class="text-lg font-bold text-gray-800">Datos de Entrega</h2>
+                </div>
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-600 mb-1">Nombre *</label>
+                        <input type="text" id="client-name" placeholder="Tu nombre" class="w-full px-3 py-2 text-sm border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-red-400">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-600 mb-1">Teléfono de contacto *</label>
+                        <input type="tel" id="client-phone" placeholder="Ej. 6531234567" class="w-full px-3 py-2 text-sm border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-red-400">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-600 mb-1">Datos de Privada *</label>
+                        <textarea id="client-address" rows="3" placeholder="Privada, número de casa, block, torre o referencias..." class="w-full px-3 py-2 text-sm border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-red-400"></textarea>
                     </div>
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <section class="mb-12">
-            <div class="flex items-center space-x-3 mb-6 border-b border-gray-200 pb-2">
-                <i class="fa-solid fa-ice-cream text-yellow-500 text-2xl"></i>
-                <h2 class="text-2xl font-bold text-gray-800">Antojitos & Crepas</h2>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
-                    <img src="WhatsApp Image 2026-05-29 at 9.50.11 AM.jpeg" alt="Vasitos de jericalla o flan" class="w-full h-48 object-cover">
-                    <div class="p-4 flex flex-col flex-grow justify-between">
-                        <div>
-                            <h3 class="font-bold text-lg text-gray-900 product-name">Postres individuales</h3>
-                            <p class="text-gray-500 text-sm mt-1">Vasitos individuales listos con un toque de canela.</p>
-                        </div>
-                        <div class="mt-4 flex items-center justify-between">
-                            <span class="text-xl font-extrabold text-red-500">$<span class="product-price">25</span></span>
-                            <div class="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
-                                <button onclick="changeQty(this, -1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">-</button>
-                                <span class="qty font-bold px-2">0</span>
-                                <button onclick="changeQty(this, 1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">+</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
-                    <img src="WhatsApp Image 2026-05-29 at 9.50.07 AM.jpeg" alt="Crepa fresa chocolate" class="w-full h-48 object-cover">
-                    <div class="p-4 flex flex-col flex-grow justify-between">
-                        <div>
-                            <h3 class="font-bold text-lg text-gray-900 product-name">Crepa Fresa y Chocolate</h3>
-                            <p class="text-gray-500 text-sm mt-1">Preparada con fresas frescas cortadas y chispas de chocolate fino.</p>
-                        </div>
-                        <div class="mt-4 flex items-center justify-between">
-                            <span class="text-xl font-extrabold text-red-500">$<span class="product-price">65</span></span>
-                            <div class="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
-                                <button onclick="changeQty(this, -1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">-</button>
-                                <span class="qty font-bold px-2">0</span>
-                                <button onclick="changeQty(this, 1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">+</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
-                    <img src="WhatsApp Image 2026-05-29 at 9.50.08 AM.jpeg" alt="Plátanos fritos" class="w-full h-48 object-cover">
-                    <div class="p-4 flex flex-col flex-grow justify-between">
-                        <div>
-                            <h3 class="font-bold text-lg text-gray-900 product-name">Plátanos Fritos con Crema</h3>
-                            <p class="text-gray-500 text-sm mt-1">Plátanos machos fritos, cubiertos de crema, queso rallado y un toque picante.</p>
-                        </div>
-                        <div class="mt-4 flex items-center justify-between">
-                            <span class="text-xl font-extrabold text-red-500">$<span class="product-price">45</span></span>
-                            <div class="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
-                                <button onclick="changeQty(this, -1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">-</button>
-                                <span class="qty font-bold px-2">0</span>
-                                <button onclick="changeQty(this, 1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">+</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col">
-                    <img src="WhatsApp Image 2026-05-29 at 9.50.09 AM (1).jpeg" alt="Sopes o chalupitas" class="w-full h-48 object-cover">
-                    <div class="p-4 flex flex-col flex-grow justify-between">
-                        <div>
-                            <h3 class="font-bold text-lg text-gray-900 product-name">Sopes / Antojitos Mexicanos</h3>
-                            <p class="text-gray-500 text-sm mt-1">Base de maíz frita con deliciosa salsa roja casera, crema y queso fresco.</p>
-                        </div>
-                        <div class="mt-4 flex items-center justify-between">
-                            <span class="text-xl font-extrabold text-red-500">$<span class="product-price">50</span></span>
-                            <div class="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
-                                <button onclick="changeQty(this, -1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">-</button>
-                                <span class="qty font-bold px-2">0</span>
-                                <button onclick="changeQty(this, 1)" class="w-8 h-8 rounded bg-white font-bold shadow-sm hover:bg-gray-50">+</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="max-w-2xl mx-auto bg-white rounded-2xl p-6 border border-gray-100 shadow-sm mb-8">
-            <div class="flex items-center space-x-3 mb-4 border-b border-gray-100 pb-2">
-                <i class="fa-solid fa-user-tag text-red-500 text-xl"></i>
-                <h2 class="text-xl font-bold text-gray-800">Datos para la Entrega</h2>
-            </div>
-            <div class="space-y-4">
-                <div>
-                    <label class="block text-sm font-semibold text-gray-600 mb-1">Nombre Completo *</label>
-                    <input type="text" id="client-name" placeholder="Ej. Juan Pérez" class="w-full px-4 py-2 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-red-400">
-                </div>
-                <div>
-                    <label class="block text-sm font-semibold text-gray-600 mb-1">Teléfono de contacto *</label>
-                    <input type="tel" id="client-phone" placeholder="Ej. 653 123 4567" class="w-full px-4 py-2 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-red-400">
-                </div>
-                <div>
-                    <label class="block text-sm font-semibold text-gray-600 mb-1">Dirección Completa *</label>
-                    <textarea id="client-address" rows="2" placeholder="Calle, número, colonia y referencias..." class="w-full px-4 py-2 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-red-400"></textarea>
-                </div>
-            </div>
-        </section>
+        </div>
 
     </main>
 
@@ -251,13 +315,10 @@
         function sendOrder() {
             const phoneNumber = "526535391803"; // Destinatario (DELI-YOLI)
             
-            // Captura los datos de los inputs agregados
             const name = document.getElementById('client-name').value.trim();
             const phone = document.getElementById('client-phone').value.trim();
             const address = document.getElementById('client-address').value.trim();
 
-            // Validar que hayan seleccionado productos primero
-            let hasItems = false;
             const cards = document.querySelectorAll('.product-card');
             const grandTotal = document.getElementById('grand-total').innerText;
 
@@ -266,18 +327,16 @@
                 return;
             }
 
-            // Validar que los campos de datos no estén vacíos
             if (!name || !phone || !address) {
-                alert("Por favor completa todos tus datos (Nombre, Teléfono y Dirección) para continuar con la entrega.");
+                alert("Por favor completa todos tus datos (Nombre, Teléfono y Datos de Privada) para continuar.");
                 return;
             }
 
-            // Construir encabezado del mensaje con los datos del cliente
             let message = "¡Hola DELI-YOLI! 🍕✨\n";
             message += "Me gustaría realizar un nuevo pedido.\n\n";
-            message += `👤 *Cliente:* ${name}\n`;
+            message += `👤 *Nombre:* ${name}\n`;
             message += `📞 *Teléfono:* ${phone}\n`;
-            message += `📍 *Dirección:* ${address}\n\n`;
+            message += `📍 *Datos de Privada:* ${address}\n\n`;
             message += "--- *DETALLE DEL PEDIDO* ---\n";
             
             cards.forEach(card => {
@@ -292,7 +351,6 @@
             
             message += `\n💰 *Total a pagar: $${grandTotal}*`;
             
-            // Abrir API de WhatsApp
             const url = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodeURIComponent(message)}`;
             window.open(url, '_blank');
         }
